@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jamiaimamnavavi-ra.com/sitemap.xml
